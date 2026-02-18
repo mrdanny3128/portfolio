@@ -4,18 +4,16 @@ function About() {
   return (
     <motion.section
       id="about"
-      initial={{ opacity: 0, y: 50 }}
+      initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.8 }}
+      transition={{ duration: 0.6 }}
       viewport={{ once: true }}
     >
       <h2>About Me</h2>
       <p>
-        I am passionate about building software and analyzing football tactics
-        using machine learning.
+        I am a Computer Science graduate passionate about building scalable Software, Web Applications and applying Machine Learning to real-world problems.
       </p>
     </motion.section>
-   
   );
 }
 

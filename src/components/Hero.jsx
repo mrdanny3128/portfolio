@@ -8,15 +8,17 @@ function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        Hi, I'm Taif Tanjil Srabon 👋
+        Taif Tanjil Srabon 
       </motion.h1>
+
+  
 
       <motion.p
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.5, duration: 1 }}
       >
-        Aspiring Software Engineer & Sports Analyst
+        Software Engineer | React Developer | Machine Learning Enthusiast | Sports Analyst
       </motion.p>
     </section>
   );

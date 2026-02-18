@@ -7,6 +7,7 @@ function Navbar() {
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <a href="\Srabon CV.pdf" download>Download Resume</a>
       </div>
     </nav>
   );

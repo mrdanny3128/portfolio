@@ -50,28 +50,76 @@ h3 {
 }
 
 /* Hero */
-.hero {
-  padding-top: 120px;
+.hero-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
 }
+
+.hero-buttons a {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.hero-buttons a:first-child {
+  background: #0ea5e9;
+  color: white;
+}
+
+.hero-buttons a:last-child {
+  border: 1px solid #0ea5e9;
+  color: #0ea5e9;
+}
+
 
 /*Project*/
-.project-card {
-  background: #1e293b;
-  padding-top: 20px;
-  border-radius: 15px;
-  width: 400px;
-  box-shadow: 0 5px 15px rgba(8, 208, 212, 0.3);
-  transition: 0.3s ease;
-  position: relative;  /* add this */
-  z-index: 1;
-}
-
 .project-container {
   display: flex;
-  justify-content: center;   /* center horizontally */
- align-items: center;
+  justify-content: center;
   gap: 30px;
   flex-wrap: wrap;
-  margin-top: 40px;
-  width: 100%;
 }
+
+.project-card {
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 255, 255, 0.08);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 255, 255, 0.2);
+}
+
+.project-card h3 {
+  color: #ff5722;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.project-icon {
+  margin-top: 15px;
+}
+
+.project-icon a {
+  color: #38bdf8;
+  transition: 0.3s;
+}
+
+.project-icon a:hover {
+  color: white;
+  transform: scale(1.2);
+}
+
