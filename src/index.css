@@ -73,7 +73,44 @@ h3 {
   border: 1px solid #0ea5e9;
   color: #0ea5e9;
 }
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
 
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* IMPORTANT FIX */
+.hero-text {
+  display: block;   /* This fixes your problem */
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+/* IMAGE RIGHT */
+.hero-image img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #0ea5e9;
+  box-shadow: 0 0 25px rgba(14, 165, 233, 0.6);
+}
 
 /*Project*/
 .project-container {
@@ -123,3 +160,11 @@ h3 {
   transform: scale(1.2);
 }
 
+@media (max-width: 900px) {
+  .hero-image {
+    position: static;
+    margin-top: 30px;
+    transform: none;
+    text-align: center;
+  }
+}
